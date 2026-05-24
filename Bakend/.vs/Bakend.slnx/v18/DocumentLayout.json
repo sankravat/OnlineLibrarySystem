@@ -1,0 +1,458 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\dtos\\book\\bookresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\dtos\\book\\bookresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\dtos\\book\\updatebookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\dtos\\book\\updatebookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\dtos\\book\\createbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\dtos\\book\\createbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\helpers\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\helpers\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\helpers\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\helpers\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\helpers\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\helpers\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\helpers\\jwttokenhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\helpers\\jwttokenhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\interfaces\\services\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\interfaces\\services\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\interfaces\\repositories\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\interfaces\\repositories\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\interfaces\\repositories\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\interfaces\\repositories\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|c:\\hcl_.net_traning\\visualstudio_projects\\onlinelibrarymanagementprojecthcl\\bakend\\bakend\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6577058-4E79-366D-2077-371E6B5AA252}|Bakend\\Bakend.csproj|solutionrelative:bakend\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateBookDto.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\DTOs\\Book\\CreateBookDto.cs",
+              "RelativeDocumentMoniker": "Bakend\\DTOs\\Book\\CreateBookDto.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\DTOs\\Book\\CreateBookDto.cs",
+              "RelativeToolTip": "Bakend\\DTOs\\Book\\CreateBookDto.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwBsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:15:39.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UpdateBookDto.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\DTOs\\Book\\UpdateBookDto.cs",
+              "RelativeDocumentMoniker": "Bakend\\DTOs\\Book\\UpdateBookDto.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\DTOs\\Book\\UpdateBookDto.cs",
+              "RelativeToolTip": "Bakend\\DTOs\\Book\\UpdateBookDto.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwBsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:17:04.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Program.cs",
+              "RelativeDocumentMoniker": "Bakend\\Program.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Program.cs",
+              "RelativeToolTip": "Bakend\\Program.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAmwK8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:34:00.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Bakend\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "Bakend\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:30:35.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\appsettings.json",
+              "RelativeDocumentMoniker": "Bakend\\appsettings.json",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\appsettings.json",
+              "RelativeToolTip": "Bakend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-22T07:10:23.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookResponseDto.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\DTOs\\Book\\BookResponseDto.cs",
+              "RelativeDocumentMoniker": "Bakend\\DTOs\\Book\\BookResponseDto.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\DTOs\\Book\\BookResponseDto.cs",
+              "RelativeToolTip": "Bakend\\DTOs\\Book\\BookResponseDto.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwC8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:17:34.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Entities\\Book.cs",
+              "RelativeDocumentMoniker": "Bakend\\Entities\\Book.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Entities\\Book.cs",
+              "RelativeToolTip": "Bakend\\Entities\\Book.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwD4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:11:40.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Helpers\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Bakend\\Helpers\\ApiResponse.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Helpers\\ApiResponse.cs",
+              "RelativeToolTip": "Bakend\\Helpers\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:19:54.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "Bakend\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Controllers\\BookController.cs",
+              "RelativeToolTip": "Bakend\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:33:14.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Helpers\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "Bakend\\Helpers\\JwtSettings.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Helpers\\JwtSettings.cs",
+              "RelativeToolTip": "Bakend\\Helpers\\JwtSettings.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA6wBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:18:32.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Bakend\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Bakend\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAmwDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:32:32.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "Bakend\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeToolTip": "Bakend\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAcwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:14:58.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Helpers\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Bakend\\Helpers\\MappingProfile.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Helpers\\MappingProfile.cs",
+              "RelativeToolTip": "Bakend\\Helpers\\MappingProfile.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:20:29.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "JwtTokenHelper.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Helpers\\JwtTokenHelper.cs",
+              "RelativeDocumentMoniker": "Bakend\\Helpers\\JwtTokenHelper.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Helpers\\JwtTokenHelper.cs",
+              "RelativeToolTip": "Bakend\\Helpers\\JwtTokenHelper.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:19:08.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Bakend\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "Bakend\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAcwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:14:04.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Bakend\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "Bakend\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:14:29.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "Bakend\\Services\\BookService.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Services\\BookService.cs",
+              "RelativeToolTip": "Bakend\\Services\\BookService.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAmwHgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:28:34.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Bakend\\Services\\AuthService.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Services\\AuthService.cs",
+              "RelativeToolTip": "Bakend\\Services\\AuthService.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAmwH8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:29:11.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Repositories\\BookRepository.cs",
+              "RelativeDocumentMoniker": "Bakend\\Repositories\\BookRepository.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Repositories\\BookRepository.cs",
+              "RelativeToolTip": "Bakend\\Repositories\\BookRepository.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAmwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:26:44.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Repositories\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "Bakend\\Repositories\\AuthRepository.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Repositories\\AuthRepository.cs",
+              "RelativeToolTip": "Bakend\\Repositories\\AuthRepository.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAmwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:27:08.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Interfaces\\Services\\IBookService.cs",
+              "RelativeDocumentMoniker": "Bakend\\Interfaces\\Services\\IBookService.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Interfaces\\Services\\IBookService.cs",
+              "RelativeToolTip": "Bakend\\Interfaces\\Services\\IBookService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:23:30.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Bakend\\Interfaces\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Bakend\\Interfaces\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:25:54.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IBookRepository.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Interfaces\\Repositories\\IBookRepository.cs",
+              "RelativeDocumentMoniker": "Bakend\\Interfaces\\Repositories\\IBookRepository.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Interfaces\\Repositories\\IBookRepository.cs",
+              "RelativeToolTip": "Bakend\\Interfaces\\Repositories\\IBookRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA6wBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:21:23.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Interfaces\\Repositories\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "Bakend\\Interfaces\\Repositories\\IAuthRepository.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Interfaces\\Repositories\\IAuthRepository.cs",
+              "RelativeToolTip": "Bakend\\Interfaces\\Repositories\\IAuthRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:22:34.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Data\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "Bakend\\Data\\DataSeeder.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Data\\DataSeeder.cs",
+              "RelativeToolTip": "Bakend\\Data\\DataSeeder.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:13:10.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Bakend\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Bakend\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:12:39.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Entities\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Bakend\\Entities\\ApplicationUser.cs",
+              "ToolTip": "C:\\HCL_.net_traning\\VisualStudio_Projects\\OnlineLibraryManagementProjectHCL\\Bakend\\Bakend\\Entities\\ApplicationUser.cs",
+              "RelativeToolTip": "Bakend\\Entities\\ApplicationUser.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:11:13.233Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

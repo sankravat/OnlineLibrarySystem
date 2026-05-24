@@ -1,0 +1,6 @@
+@Bakend_HostAddress = http://localhost:5152
+
+GET {{Bakend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

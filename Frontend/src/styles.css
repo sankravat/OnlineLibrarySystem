@@ -1,0 +1,509 @@
+/* 
+   LibFlow - Online Book Management System Global Styling
+   Premium Modern Glassmorphism Theme (Light & Dark Modes)
+*/
+
+/* 1. Typography & Import */
+@import "@angular/material/prebuilt-themes/deeppurple-amber.css";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+/* 2. Global Variables & Color Tokens */
+:root {
+  /* Fonts */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+
+  /* HSL Colors - Dark Theme (Default) */
+  --bg-primary-hsl: 222 47% 6%;
+  --bg-secondary-hsl: 224 71% 4%;
+  --bg-tertiary-hsl: 215 25% 12%;
+  
+  --bg-primary: hsl(var(--bg-primary-hsl));
+  --bg-secondary: hsl(var(--bg-secondary-hsl));
+  --bg-tertiary: hsl(var(--bg-tertiary-hsl));
+  
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --accent-color: #06b6d4;
+  --accent-glow: rgba(6, 182, 212, 0.4);
+  --accent-gradient: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+  --primary-gradient: linear-gradient(135deg, #a855f7 0%, #7c3aed 100%);
+  --rose-gradient: linear-gradient(135deg, #f43f5e 0%, #e11d48 100%);
+
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-glow: rgba(255, 255, 255, 0.15);
+
+  --glass-bg: rgba(15, 23, 42, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-shadow: rgba(0, 0, 0, 0.25);
+  
+  /* Scrollbar */
+  --scrollbar-thumb: rgba(255, 255, 255, 0.15);
+  --scrollbar-track: rgba(0, 0, 0, 0.2);
+}
+
+body.light-theme {
+  /* HSL Colors - Light Theme */
+  --bg-primary-hsl: 210 40% 96%;
+  --bg-secondary-hsl: 210 40% 98%;
+  --bg-tertiary-hsl: 0 0% 100%;
+  
+  --bg-primary: hsl(var(--bg-primary-hsl));
+  --bg-secondary: hsl(var(--bg-secondary-hsl));
+  --bg-tertiary: hsl(var(--bg-tertiary-hsl));
+  
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  --accent-color: #0891b2;
+  --accent-glow: rgba(8, 145, 178, 0.25);
+  --accent-gradient: linear-gradient(135deg, #0891b2 0%, #2563eb 100%);
+  --primary-gradient: linear-gradient(135deg, #9333ea 0%, #6d28d9 100%);
+  
+  --border-color: rgba(0, 0, 0, 0.06);
+  --border-glow: rgba(0, 0, 0, 0.12);
+
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(0, 0, 0, 0.06);
+  --glass-shadow: rgba(0, 0, 0, 0.05);
+
+  /* Scrollbar */
+  --scrollbar-thumb: rgba(0, 0, 0, 0.15);
+  --scrollbar-track: rgba(0, 0, 0, 0.03);
+}
+
+/* 3. Base Elements Reset & Layout Defaults */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: var(--font-body);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+/* 4. Elegant Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-color);
+}
+
+/* For Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+/* 5. Keyframe Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* 6. Angular Material Overlay Global Customization */
+
+/* Blur & Dim Overlay Backdrop */
+.cdk-overlay-backdrop {
+  background-color: rgba(9, 13, 22, 0.6) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+body.light-theme .cdk-overlay-backdrop {
+  background-color: rgba(15, 23, 42, 0.3) !important;
+}
+
+/* Strip Default Container Styling for Custom Glass Dialogs */
+.glassmorphism-dialog-overlay .mat-mdc-dialog-container {
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.glassmorphism-dialog-overlay .mat-mdc-dialog-surface {
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 20px !important;
+  overflow: visible !important;
+}
+
+.glassmorphism-dialog-overlay {
+  animation: scaleUpDialog 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+}
+
+@keyframes scaleUpDialog {
+  from {
+    opacity: 0;
+    transform: scale(0.92) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Custom Snackbars Toast Style Overrides */
+.mat-mdc-snack-bar-container.toast-success .mdc-snackbar__surface {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.95) 0%, rgba(4, 120, 87, 0.95) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 10px 30px rgba(16, 185, 129, 0.25) !important;
+  backdrop-filter: blur(8px);
+  border-radius: 12px !important;
+  padding: 0.25rem 0.5rem !important;
+}
+
+.mat-mdc-snack-bar-container.toast-error .mdc-snackbar__surface {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.95) 0%, rgba(185, 28, 28, 0.95) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 10px 30px rgba(239, 68, 68, 0.25) !important;
+  backdrop-filter: blur(8px);
+  border-radius: 12px !important;
+  padding: 0.25rem 0.5rem !important;
+}
+
+.mat-mdc-snack-bar-container.toast-warning .mdc-snackbar__surface {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.95) 0%, rgba(217, 119, 6, 0.95) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 10px 30px rgba(245, 158, 11, 0.25) !important;
+  backdrop-filter: blur(8px);
+  border-radius: 12px !important;
+  padding: 0.25rem 0.5rem !important;
+}
+
+.mat-mdc-snack-bar-container.toast-info .mdc-snackbar__surface {
+  background: linear-gradient(135deg, rgba(6, 182, 212, 0.95) 0%, rgba(8, 145, 178, 0.95) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 10px 30px rgba(6, 182, 212, 0.25) !important;
+  backdrop-filter: blur(8px);
+  border-radius: 12px !important;
+  padding: 0.25rem 0.5rem !important;
+}
+
+.mat-mdc-snack-bar-container .mdc-snackbar__label {
+  color: #ffffff !important;
+  font-family: var(--font-body) !important;
+  font-weight: 500 !important;
+  font-size: 0.925rem !important;
+}
+
+.mat-mdc-snack-bar-container .mdc-snackbar__actions button {
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-family: var(--font-body) !important;
+  font-weight: 700 !important;
+  font-size: 0.8rem !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+}
+
+/* 7. Premium Angular Material Form Field customization */
+.mat-mdc-text-field-wrapper {
+  background: rgba(255, 255, 255, 0.02) !important;
+  border-radius: 12px !important;
+  transition: all 0.2s ease !important;
+}
+
+body.light-theme .mat-mdc-text-field-wrapper {
+  background: rgba(0, 0, 0, 0.02) !important;
+}
+
+.mdc-notched-outline__leading,
+.mdc-notched-outline__notch,
+.mdc-notched-outline__trailing {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  border-width: 1px !important;
+  transition: border-color 0.2s ease !important;
+}
+
+body.light-theme .mdc-notched-outline__leading,
+body.light-theme .mdc-notched-outline__notch,
+body.light-theme .mdc-notched-outline__trailing {
+  border-color: rgba(0, 0, 0, 0.08) !important;
+}
+
+/* focused outline border */
+.mat-mdc-form-field.mat-focused .mdc-notched-outline__leading,
+.mat-mdc-form-field.mat-focused .mdc-notched-outline__notch,
+.mat-mdc-form-field.mat-focused .mdc-notched-outline__trailing {
+  border-color: #06b6d4 !important;
+  border-width: 2px !important;
+}
+
+/* hover outline border */
+.mat-mdc-form-field:hover:not(.mat-focused) .mdc-notched-outline__leading,
+.mat-mdc-form-field:hover:not(.mat-focused) .mdc-notched-outline__notch,
+.mat-mdc-form-field:hover:not(.mat-focused) .mdc-notched-outline__trailing {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+body.light-theme .mat-mdc-form-field:hover:not(.mat-focused) .mdc-notched-outline__leading,
+body.light-theme .mat-mdc-form-field:hover:not(.mat-focused) .mdc-notched-outline__notch,
+body.light-theme .mat-mdc-form-field:hover:not(.mat-focused) .mdc-notched-outline__trailing {
+  border-color: rgba(0, 0, 0, 0.2) !important;
+}
+
+/* label color */
+.mat-mdc-form-field .mat-mdc-floating-label {
+  color: #64748b !important;
+  font-family: var(--font-body) !important;
+}
+
+.mat-mdc-form-field.mat-focused .mat-mdc-floating-label {
+  color: #06b6d4 !important;
+}
+
+/* input text color */
+.mat-mdc-form-field input {
+  color: #f8fafc !important;
+  font-family: var(--font-body) !important;
+}
+
+body.light-theme .mat-mdc-form-field input {
+  color: #0f172a !important;
+}
+
+/* 8. Calendar Panel Datepicker Styling */
+.mat-datepicker-content {
+  background-color: #0f172a !important;
+  color: #f8fafc !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
+  backdrop-filter: blur(12px) !important;
+}
+
+body.light-theme .mat-datepicker-content {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid rgba(0, 0, 0, 0.06) !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05) !important;
+}
+
+.mat-calendar {
+  font-family: var(--font-body) !important;
+}
+
+.mat-calendar-body-cell-content {
+  color: #cbd5e1 !important;
+  font-weight: 500 !important;
+}
+
+body.light-theme .mat-calendar-body-cell-content {
+  color: #334155 !important;
+}
+
+.mat-calendar-body-selected {
+  background-color: #06b6d4 !important;
+  color: #ffffff !important;
+}
+
+.mat-calendar-header {
+  color: #ffffff !important;
+}
+
+body.light-theme .mat-calendar-header {
+  color: #0f172a !important;
+}
+
+.mat-calendar-table-header {
+  color: #94a3b8 !important;
+}
+
+/* 9. Profile Dropdown Menu Styling */
+.mat-mdc-menu-panel.profile-dropdown-menu {
+  background-color: rgba(15, 23, 42, 0.95) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
+  padding: 0.75rem !important;
+}
+
+body.light-theme .mat-mdc-menu-panel.profile-dropdown-menu {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  border: 1px solid rgba(0, 0, 0, 0.06) !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05) !important;
+}
+
+.user-details-header {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.user-details-header .user-name {
+  margin: 0;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-family: var(--font-heading);
+}
+
+body.light-theme .user-details-header .user-name {
+  color: #0f172a;
+}
+
+.user-role-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  width: fit-content;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.user-role-badge.admin {
+  background: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+}
+
+.user-role-badge.user {
+  background: rgba(59, 130, 246, 0.15);
+  color: #60a5fa;
+}
+
+body.light-theme .user-role-badge.admin {
+  background: rgba(239, 68, 68, 0.1);
+  color: #b91c1c;
+}
+
+body.light-theme .user-role-badge.user {
+  background: rgba(59, 130, 246, 0.1);
+  color: #1d4ed8;
+}
+
+.menu-divider {
+  border: 0;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 0.5rem 0;
+}
+
+body.light-theme .menu-divider {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.profile-dropdown-menu button.mat-mdc-menu-item {
+  border-radius: 8px !important;
+  color: #94a3b8 !important;
+  font-family: var(--font-body) !important;
+  font-weight: 500 !important;
+  font-size: 0.9rem !important;
+  transition: all 0.2s ease !important;
+}
+
+body.light-theme .profile-dropdown-menu button.mat-mdc-menu-item {
+  color: #475569 !important;
+}
+
+.profile-dropdown-menu button.mat-mdc-menu-item:hover {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+  color: #ffffff !important;
+}
+
+body.light-theme .profile-dropdown-menu button.mat-mdc-menu-item:hover {
+  background-color: rgba(0, 0, 0, 0.03) !important;
+  color: #0f172a !important;
+}
+
+.logout-menu-item {
+  color: #f43f5e !important;
+}
+
+.logout-menu-item:hover {
+  background-color: rgba(244, 63, 94, 0.08) !important;
+  color: #f43f5e !important;
+}
+
+/* 10. General Styling Utilities & Helpers */
+.glass-panel {
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: 0 8px 32px 0 var(--glass-shadow) !important;
+}
+
+.glow-btn {
+  background: var(--accent-gradient) !important;
+  color: #ffffff !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 14px var(--accent-glow) !important;
+  transition: all 0.2s ease !important;
+}
+
+.glow-btn:hover:not(:disabled) {
+  box-shadow: 0 6px 18px var(--accent-glow) !important;
+  transform: translateY(-1px);
+}
